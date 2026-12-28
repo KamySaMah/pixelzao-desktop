@@ -50,7 +50,7 @@ Hora e clima no centro, e o cenário vivo ocupando o monitor inteiro. Abre com u
 
 ## Veja em movimento
 
-<a href="video/pixelzao-desktop.mp4"><img src="imagens/video.jpg" width="640" alt="Assistir ao vídeo do Pixelzão para computador"></a>
+<img src="imagens/demonstracao.webp" alt="Demonstração no computador: barra, painel, previsão completa, troca de cidade e tela cheia">
 
 ## Como instalar
 
@@ -87,4 +87,4 @@ Este espaço é para conhecer e baixar o app, por isso o código não está incl
 
 Previsão, ar e mar: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Avisos: INMET. O app não representa o governo nem tem vínculo com ele. Fontes Jersey 10 e Tiny5, [licença OFL](licencas).
 
-Criado no Rio de Janeiro por [@brenoleal.dsgn](https://www.instagram.com/brenoleal.dsgn). © 2026
+Ideia, direção e design: [@brenoleal.dsgn](https://www.instagram.com/brenoleal.dsgn), no Rio de Janeiro. Código desenvolvido com ajuda de IA (Claude). © 2026
