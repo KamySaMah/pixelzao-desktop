@@ -8,7 +8,7 @@ Grátis, sem anúncios e com menos de 1 MB.
 
 *Pixel art weather for your Windows taskbar and Mac menu bar, with 36 living scenes of Brazil. Free, no ads. App in Portuguese.*
 
-**[Baixar para Windows](../../raw/main/baixar/Pixelzao-Desktop-1.1.exe)** · **[Baixar para Mac](../../raw/main/baixar/Pixelzao-Mac-1.0.4.zip)** · [Novidades](baixar) · [Versão para Android](../../../pixelzao-android)
+**[Baixar para Windows](../../raw/main/baixar/Pixelzao-Desktop-1.1.1.exe)** · **[Baixar para Mac](../../raw/main/baixar/Pixelzao-Mac-1.0.4.zip)** · [Novidades](baixar) · [Versão para Android](../../../pixelzao-android)
 
 ## Muito movimento, pouco peso
 
@@ -56,7 +56,7 @@ Hora e clima no centro, e o cenário vivo ocupando o monitor inteiro. Abre com u
 
 | Sistema | Arquivo | Situação |
 |---|---|---|
-| Windows 10 e 11 | [Pixelzao-Desktop-1.1.exe](../../raw/main/baixar/Pixelzao-Desktop-1.1.exe) | Pronto |
+| Windows 10 e 11 | [Pixelzao-Desktop-1.1.1.exe](../../raw/main/baixar/Pixelzao-Desktop-1.1.1.exe) | Pronto |
 | macOS 11 ou mais novo, chip Apple ou Intel | [Pixelzao-Mac-1.0.4.zip](../../raw/main/baixar/Pixelzao-Mac-1.0.4.zip) | Em teste |
 
 **Windows**
